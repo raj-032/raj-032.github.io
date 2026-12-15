@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Chekka Nookaraju — Senior Python Developer &amp; Data Engineer</title>
 <meta name="description" content="Portfolio of Chekka Nookaraju — Senior Python Developer, Data Engineer and ETL specialist building backend services, REST APIs and data pipelines with Python, Flask, FastAPI, Apache Airflow, Oracle and PostgreSQL." />
-<meta name="theme-color" content="#0b1220" />
+<meta name="theme-color" content="#faf6f1" />
 
 <!-- Theme init (runs before paint to avoid flash) -->
 <script>
@@ -36,14 +36,14 @@
         },
         colors: {
           brand: {
-            50: '#eef4ff', 100: '#dbe7fe', 200: '#bfd3fe', 300: '#93b4fd',
-            400: '#608dfa', 500: '#3b63f6', 600: '#2547eb', 700: '#1d37d8',
-            800: '#1e30af', 900: '#1e2a8a',
+            50: '#effaf7', 100: '#d7f2e7', 200: '#b2e4d2', 300: '#7fd0b6',
+            400: '#4ab595', 500: '#2b9a7a', 600: '#1d7d63', 700: '#196451',
+            800: '#175142', 900: '#144335',
           },
         },
         boxShadow: {
-          soft: '0 1px 2px rgba(15,23,42,.05), 0 8px 24px -12px rgba(15,23,42,.12)',
-          lift: '0 2px 4px rgba(15,23,42,.06), 0 20px 40px -16px rgba(37,71,235,.25)',
+          soft: '0 1px 2px rgba(67,52,35,.05), 0 8px 24px -12px rgba(67,52,35,.14)',
+          lift: '0 2px 4px rgba(67,52,35,.06), 0 20px 40px -16px rgba(29,125,99,.28)',
         },
       },
     },
@@ -51,29 +51,29 @@
 </script>
 
 <style>
-  :root { --line: #e2e8f0; }
-  .dark { --line: #1e293b; }
+  :root { --line: #e9e0d3; }
+  .dark { --line: #26332e; }
   body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-  ::selection { background: #2547eb; color: #fff; }
+  ::selection { background: #1d7d63; color: #fff; }
 
-  :focus-visible { outline: 2px solid #2547eb; outline-offset: 2px; border-radius: 4px; }
+  :focus-visible { outline: 2px solid #1d7d63; outline-offset: 2px; border-radius: 4px; }
 
   /* Scroll reveal — subtle, one-shot */
   .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
   .reveal.in { opacity: 1; transform: none; }
 
   /* Pipeline diagram */
-  .pipe-box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.2; }
-  .dark .pipe-box { fill: #111c30; stroke: #2b3d5c; }
-  .pipe-box-core { fill: #2547eb; stroke: #2547eb; }
-  .pipe-title { font-family: Inter, sans-serif; font-weight: 600; fill: #0f172a; }
-  .dark .pipe-title { fill: #e2e8f0; }
-  .pipe-sub { font-family: Inter, sans-serif; fill: #64748b; }
-  .dark .pipe-sub { fill: #94a3b8; }
+  .pipe-box { fill: #fffdf9; stroke: #d9cdb8; stroke-width: 1.2; }
+  .dark .pipe-box { fill: #182420; stroke: #2e4038; }
+  .pipe-box-core { fill: #1d7d63; stroke: #1d7d63; }
+  .pipe-title { font-family: Inter, sans-serif; font-weight: 600; fill: #292524; }
+  .dark .pipe-title { fill: #e7e5e4; }
+  .pipe-sub { font-family: Inter, sans-serif; fill: #78716c; }
+  .dark .pipe-sub { fill: #a8a29e; }
   .pipe-title-core { font-family: Inter, sans-serif; font-weight: 700; fill: #ffffff; }
   .pipe-sub-core { font-family: Inter, sans-serif; fill: #bfd3fe; }
-  .pipe-link { stroke: #94a3b8; stroke-width: 1.6; fill: none; stroke-dasharray: 5 5; }
-  .dark .pipe-link { stroke: #475569; }
+  .pipe-link { stroke: #a8a29e; stroke-width: 1.6; fill: none; stroke-dasharray: 5 5; }
+  .dark .pipe-link { stroke: #57534e; }
   @keyframes dashmove { to { stroke-dashoffset: -40; } }
   .pipe-link { animation: dashmove 1.6s linear infinite; }
 
@@ -85,11 +85,11 @@
   .nav-link { position: relative; }
   .nav-link::after {
     content: ''; position: absolute; left: 0; bottom: -4px; height: 2px; width: 0;
-    background: #2547eb; border-radius: 2px; transition: width .25s ease;
+    background: #1d7d63; border-radius: 2px; transition: width .25s ease;
   }
   .nav-link:hover::after, .nav-link.active::after { width: 100%; }
-  .nav-link.active { color: #2547eb; }
-  .dark .nav-link.active { color: #93b4fd; }
+  .nav-link.active { color: #1d7d63; }
+  .dark .nav-link.active { color: #7fd0b6; }
 
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
@@ -101,12 +101,12 @@
 </style>
 </head>
 
-<body class="bg-slate-50 text-slate-800 font-sans dark:bg-[#0b1220] dark:text-slate-200 transition-colors duration-300">
+<body class="bg-[#faf6f1] text-stone-700 font-sans dark:bg-[#121714] dark:text-stone-200 transition-colors duration-300">
 
 <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-[60] focus:bg-brand-600 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Skip to content</a>
 
 <!-- ============ HEADER ============ -->
-<header class="fixed top-0 inset-x-0 z-50 bg-white/80 dark:bg-[#0b1220]/85 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<header class="fixed top-0 inset-x-0 z-50 bg-white/80 dark:bg-[#121714]/85 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
     <a href="#home" class="flex items-center gap-3 shrink-0" aria-label="Chekka Nookaraju — home">
       <span class="w-9 h-9 rounded-xl bg-brand-600 text-white font-display font-bold text-sm flex items-center justify-center shadow-soft" aria-hidden="true">CN</span>
@@ -140,7 +140,7 @@
       </button>
     </div>
   </div>
-  <nav id="mobileMenu" class="md:hidden hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-[#0b1220] px-4 py-3 space-y-1 text-[15px] font-medium" aria-label="Mobile">
+  <nav id="mobileMenu" class="md:hidden hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-[#121714] px-4 py-3 space-y-1 text-[15px] font-medium" aria-label="Mobile">
     <a href="#about" class="block px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">About</a>
     <a href="#skills" class="block px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">Skills</a>
     <a href="#projects" class="block px-3 py-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">Projects</a>
@@ -196,10 +196,20 @@
         </dl>
       </div>
 
+      <div class="space-y-10">
+      <!-- Profile photo -->
+      <div class="reveal in relative mx-auto w-72 sm:w-80 lg:w-96">
+        <div class="absolute -inset-3 rounded-[2.5rem] bg-gradient-to-br from-brand-200 via-amber-100 to-rose-100 dark:from-brand-800 dark:via-stone-800 dark:to-stone-800 -rotate-3" aria-hidden="true"></div>
+        <img src="profile.jpg" alt="Chekka Nookaraju — Senior Python Developer and Data Engineer" width="384" height="384"
+             class="relative w-full aspect-square object-cover rounded-[2rem] border-4 border-white dark:border-stone-700 shadow-lift rotate-2" />
+        <p class="relative mt-4 text-center font-display font-bold text-lg text-stone-800 dark:text-stone-100">Chekka Nookaraju</p>
+        <p class="relative text-center text-sm font-medium text-stone-500 dark:text-stone-400">Senior Python Developer · Data Engineer</p>
+      </div>
+
       <!-- Pipeline visual: sources -> validation -> Airflow -> outputs -->
-      <figure class="reveal in bg-white dark:bg-[#0e1729] border border-slate-200 dark:border-slate-800 rounded-3xl shadow-soft p-4 sm:p-6" aria-label="Data pipeline diagram: enterprise databases flow through Python validation and Airflow scheduling into reports and APIs">
+      <figure class="reveal in bg-white dark:bg-[#182420] border border-slate-200 dark:border-slate-800 rounded-3xl shadow-soft p-4 sm:p-6" aria-label="Data pipeline diagram: enterprise databases flow through Python validation and Airflow scheduling into reports and APIs">
         <figcaption class="flex items-center justify-between px-1 pb-3">
-          <span class="font-mono text-xs text-slate-500 dark:text-slate-400">nightly_reconciliation.dag</span>
+          <span class="font-mono text-xs text-slate-500 dark:text-slate-400">pricing_reconcilation.dag</span>
           <span class="flex gap-1.5" aria-hidden="true"><span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span></span>
         </figcaption>
         <svg viewBox="0 0 640 370" class="w-full h-auto" role="img" aria-label="ETL pipeline diagram">
@@ -212,9 +222,9 @@
           <path class="pipe-link" d="M542 202 L576 258"/>
 
           <!-- moving dots -->
-          <circle class="pipe-dot" r="4" fill="#2563eb"><animateMotion dur="2.2s" repeatCount="indefinite" path="M170 62 L268 150"/></circle>
-          <circle class="pipe-dot" r="4" fill="#2563eb"><animateMotion dur="2.2s" begin="0.7s" repeatCount="indefinite" path="M170 185 L268 185"/></circle>
-          <circle class="pipe-dot" r="4" fill="#2563eb"><animateMotion dur="2.2s" begin="1.4s" repeatCount="indefinite" path="M170 308 L268 220"/></circle>
+          <circle class="pipe-dot" r="4" fill="#1d7d63"><animateMotion dur="2.2s" repeatCount="indefinite" path="M170 62 L268 150"/></circle>
+          <circle class="pipe-dot" r="4" fill="#1d7d63"><animateMotion dur="2.2s" begin="0.7s" repeatCount="indefinite" path="M170 185 L268 185"/></circle>
+          <circle class="pipe-dot" r="4" fill="#1d7d63"><animateMotion dur="2.2s" begin="1.4s" repeatCount="indefinite" path="M170 308 L268 220"/></circle>
           <circle class="pipe-dot" r="4" fill="#d97706"><animateMotion dur="1.6s" begin="0.3s" repeatCount="indefinite" path="M412 185 L468 185"/></circle>
           <circle class="pipe-dot" r="4" fill="#d97706"><animateMotion dur="1.6s" begin="0.9s" repeatCount="indefinite" path="M542 168 L576 110"/></circle>
           <circle class="pipe-dot" r="4" fill="#d97706"><animateMotion dur="1.6s" begin="1.3s" repeatCount="indefinite" path="M542 202 L576 258"/></circle>
@@ -267,11 +277,12 @@
           The pattern behind my work: pull from source systems, validate with business rules, schedule it, deliver the result.
         </p>
       </figure>
+      </div>
     </div>
   </section>
 
   <!-- ============ ABOUT ============ -->
-  <section id="about" class="py-16 md:py-24 bg-white dark:bg-[#0e1729] border-y border-slate-200 dark:border-slate-800 scroll-mt-20">
+  <section id="about" class="py-16 md:py-24 bg-white dark:bg-[#182420] border-y border-slate-200 dark:border-slate-800 scroll-mt-20">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-5 gap-10">
       <div class="lg:col-span-2 reveal">
         <h2 class="font-display font-bold text-3xl sm:text-4xl text-slate-900 dark:text-white tracking-tight">About</h2>
@@ -363,7 +374,7 @@
 
       <div class="mt-10 grid sm:grid-cols-2 gap-5">
         <!-- Card 1 -->
-        <article class="group reveal bg-white dark:bg-[#0e1729] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-7 shadow-soft hover:shadow-lift hover:-translate-y-1 transition-all duration-300 flex flex-col">
+        <article class="group reveal bg-white dark:bg-[#182420] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-7 shadow-soft hover:shadow-lift hover:-translate-y-1 transition-all duration-300 flex flex-col">
           <div class="flex items-start justify-between gap-3">
             <span class="w-11 h-11 rounded-xl bg-brand-50 dark:bg-brand-600/10 text-brand-600 dark:text-brand-300 flex items-center justify-center" aria-hidden="true">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.6 2c0 5-3.8 8.7-8.6 8.7S3.4 17 3.4 12 7.2 3.3 12 3.3 20.6 7 20.6 12Z"/></svg>
@@ -383,20 +394,10 @@
             <li class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">SQL Server</li>
             <li class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">Excel Reporting</li>
           </ul>
-          <div class="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-3">
-            <a href="https://github.com/raj-032" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-semibold text-brand-700 dark:text-brand-300 hover:underline">
-              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10Z"/></svg>
-              GitHub Repo
-            </a>
-            <a href="#contact" data-project-topic="GS Deals Reconciliation Report Automation" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-brand-700 dark:hover:text-brand-300 transition-colors">
-              Discuss this project
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m0 0-6-6m6 6-6 6"/></svg>
-            </a>
-          </div>
         </article>
 
         <!-- Card 2 -->
-        <article class="group reveal bg-white dark:bg-[#0e1729] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-7 shadow-soft hover:shadow-lift hover:-translate-y-1 transition-all duration-300 flex flex-col">
+        <article class="group reveal bg-white dark:bg-[#182420] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-7 shadow-soft hover:shadow-lift hover:-translate-y-1 transition-all duration-300 flex flex-col">
           <div class="flex items-start justify-between gap-3">
             <span class="w-11 h-11 rounded-xl bg-emerald-50 dark:bg-emerald-600/10 text-emerald-600 dark:text-emerald-300 flex items-center justify-center" aria-hidden="true">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></svg>
@@ -416,20 +417,10 @@
             <li class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">SQL Server</li>
             <li class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">Business Rules</li>
           </ul>
-          <div class="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-3">
-            <a href="https://github.com/raj-032" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-semibold text-brand-700 dark:text-brand-300 hover:underline">
-              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10Z"/></svg>
-              GitHub Repo
-            </a>
-            <a href="#contact" data-project-topic="NF Cost Report Automation" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-brand-700 dark:hover:text-brand-300 transition-colors">
-              Discuss this project
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m0 0-6-6m6 6-6 6"/></svg>
-            </a>
-          </div>
         </article>
 
         <!-- Card 3 -->
-        <article class="group reveal bg-white dark:bg-[#0e1729] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-7 shadow-soft hover:shadow-lift hover:-translate-y-1 transition-all duration-300 flex flex-col">
+        <article class="group reveal bg-white dark:bg-[#182420] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-7 shadow-soft hover:shadow-lift hover:-translate-y-1 transition-all duration-300 flex flex-col">
           <div class="flex items-start justify-between gap-3">
             <span class="w-11 h-11 rounded-xl bg-amber-50 dark:bg-amber-600/10 text-amber-600 dark:text-amber-300 flex items-center justify-center" aria-hidden="true">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6Zm4 3h8M8 12h8M8 16h5"/></svg>
@@ -449,20 +440,10 @@
             <li class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">CSV Pipelines</li>
             <li class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">Data Cleaning</li>
           </ul>
-          <div class="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-3">
-            <a href="https://github.com/raj-032" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-semibold text-brand-700 dark:text-brand-300 hover:underline">
-              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10Z"/></svg>
-              GitHub Repo
-            </a>
-            <a href="#contact" data-project-topic="AWI Cost Validation Automation" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-brand-700 dark:hover:text-brand-300 transition-colors">
-              Discuss this project
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m0 0-6-6m6 6-6 6"/></svg>
-            </a>
-          </div>
         </article>
 
         <!-- Card 4 -->
-        <article class="group reveal bg-white dark:bg-[#0e1729] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-7 shadow-soft hover:shadow-lift hover:-translate-y-1 transition-all duration-300 flex flex-col">
+        <article class="group reveal bg-white dark:bg-[#182420] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-7 shadow-soft hover:shadow-lift hover:-translate-y-1 transition-all duration-300 flex flex-col">
           <div class="flex items-start justify-between gap-3">
             <span class="w-11 h-11 rounded-xl bg-violet-50 dark:bg-violet-600/10 text-violet-600 dark:text-violet-300 flex items-center justify-center" aria-hidden="true">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Zm0 0v18M4 7.5l8 4.5 8-4.5"/></svg>
@@ -482,23 +463,13 @@
             <li class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">Airflow</li>
             <li class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">PostgreSQL</li>
           </ul>
-          <div class="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-3">
-            <a href="https://github.com/raj-032" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-semibold text-brand-700 dark:text-brand-300 hover:underline">
-              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10Z"/></svg>
-              GitHub Repo
-            </a>
-            <a href="#contact" data-project-topic="Enterprise Warehouse Backend &amp; ETL Automation" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-brand-700 dark:hover:text-brand-300 transition-colors">
-              Discuss this project
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m0 0-6-6m6 6-6 6"/></svg>
-            </a>
-          </div>
         </article>
       </div>
     </div>
   </section>
 
   <!-- ============ LIVE GITHUB ============ -->
-  <section id="github" class="py-16 md:py-24 bg-white dark:bg-[#0e1729] border-y border-slate-200 dark:border-slate-800 scroll-mt-20">
+  <section id="github" class="py-16 md:py-24 bg-white dark:bg-[#182420] border-y border-slate-200 dark:border-slate-800 scroll-mt-20">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="reveal flex flex-wrap items-end justify-between gap-4">
         <div class="max-w-xl">
@@ -541,7 +512,7 @@
         </li>
 
         <li class="pl-8 relative">
-          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 dark:bg-slate-500 ring-4 ring-slate-50 dark:ring-[#0b1220]" aria-hidden="true"></span>
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 dark:bg-[#faf6f1]0 ring-4 ring-slate-50 dark:ring-[#0b1220]" aria-hidden="true"></span>
           <p class="text-sm font-semibold text-slate-500 dark:text-slate-300">Aug 2022 — Mar 2026 · Hyderabad</p>
           <h3 class="mt-1.5 font-display font-bold text-xl text-slate-900 dark:text-white">Python Developer <span class="font-sans font-medium text-base text-slate-500 dark:text-slate-400">— Arkatiss LLP</span></h3>
           <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Client: C&amp;S Wholesale Grocers</p>
@@ -567,12 +538,12 @@
 
       <!-- Education -->
       <div class="reveal mt-12 grid sm:grid-cols-2 gap-5">
-        <div class="bg-white dark:bg-[#0e1729] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-soft">
+        <div class="bg-white dark:bg-[#182420] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-soft">
           <p class="text-sm font-semibold text-brand-700 dark:text-brand-300">2019 · B.Tech</p>
           <h3 class="mt-1.5 font-display font-bold text-lg text-slate-900 dark:text-white">Electronics &amp; Communication Engineering</h3>
           <p class="mt-1 text-slate-600 dark:text-slate-300">Kakinada Institute of Engineering &amp; Technology</p>
         </div>
-        <div class="bg-white dark:bg-[#0e1729] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-soft">
+        <div class="bg-white dark:bg-[#182420] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-soft">
           <p class="text-sm font-semibold text-slate-500 dark:text-slate-300">2016 · Diploma</p>
           <h3 class="mt-1.5 font-display font-bold text-lg text-slate-900 dark:text-white">Electronics &amp; Communication Engineering</h3>
           <p class="mt-1 text-slate-600 dark:text-slate-300">KIET Polytechnic</p>
@@ -582,7 +553,7 @@
   </section>
 
   <!-- ============ CONTACT ============ -->
-  <section id="contact" class="py-16 md:py-24 bg-white dark:bg-[#0e1729] border-t border-slate-200 dark:border-slate-800 scroll-mt-20">
+  <section id="contact" class="py-16 md:py-24 bg-white dark:bg-[#182420] border-t border-slate-200 dark:border-slate-800 scroll-mt-20">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-5 gap-10">
       <div class="lg:col-span-2 reveal">
         <h2 class="font-display font-bold text-3xl sm:text-4xl text-slate-900 dark:text-white tracking-tight">Contact</h2>
@@ -617,7 +588,7 @@
         </ul>
       </div>
 
-      <form id="contactForm" class="lg:col-span-3 reveal bg-slate-50 dark:bg-[#0b1220] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8" novalidate>
+      <form id="contactForm" class="lg:col-span-3 reveal bg-[#faf6f1] dark:bg-[#121714] border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8" novalidate>
         <div class="grid sm:grid-cols-2 gap-5">
           <div>
             <label for="fieldName" class="block text-sm font-semibold text-slate-700 dark:text-slate-200">Your name</label>
@@ -748,20 +719,8 @@
     toastTimer = setTimeout(function () { toast.classList.add('hidden'); }, 3500);
   }
 
-  /* ---------- Project card -> prefill contact form ---------- */
   var subjectSelect = document.getElementById('fieldSubject');
   var messageBox = document.getElementById('fieldMessage');
-  document.querySelectorAll('[data-project-topic]').forEach(function (link) {
-    link.addEventListener('click', function () {
-      var topic = link.getAttribute('data-project-topic');
-      subjectSelect.value = 'Project discussion';
-      var preset = "Hi Nookaraju, I'd like to discuss your " + topic + " project. ";
-      if (!messageBox.value || messageBox.value.indexOf("I'd like to discuss your") !== -1) {
-        messageBox.value = preset;
-      }
-      showToast('Message started — add your details below.');
-    });
-  });
 
   /* ---------- Contact form (opens visitor's email app) ---------- */
   var form = document.getElementById('contactForm');
@@ -816,7 +775,7 @@
     var forks = r.forks_count ? '<span class="inline-flex items-center gap-1"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M6 4v6a4 4 0 0 0 4 4h4M6 20v-6M18 4v7a4 4 0 0 1-4 4h-1M18 4h-3M18 4v3"/></svg>' + r.forks_count + '</span>' : '';
     var desc = r.description ? escapeHtml(r.description) : 'No description yet — the code speaks for itself.';
     var updated = r.updated_at ? new Date(r.updated_at).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' }) : '';
-    return '<article class="bg-slate-50 dark:bg-[#0b1220] border border-slate-200 dark:border-slate-800 rounded-2xl p-5 hover:border-brand-300 dark:hover:border-brand-700 hover:shadow-soft transition-all">'
+    return '<article class="bg-[#faf6f1] dark:bg-[#121714] border border-slate-200 dark:border-slate-800 rounded-2xl p-5 hover:border-brand-300 dark:hover:border-brand-700 hover:shadow-soft transition-all">'
       + '<a href="' + escapeHtml(r.html_url) + '" target="_blank" rel="noopener" class="font-display font-bold text-slate-900 dark:text-white hover:text-brand-700 dark:hover:text-brand-300 transition-colors break-words">' + escapeHtml(r.name) + '</a>'
       + (r.fork ? '<span class="ml-2 align-middle text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400">fork</span>' : '')
       + '<p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed min-h-[3.5rem]">' + desc + '</p>'
